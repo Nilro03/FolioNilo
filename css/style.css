@@ -489,3 +489,13 @@
     .reveal { opacity: 1; transform: none; transition: none; }
     .status i { animation: none; }
   }
+
+/* Fix Strengths skill pills */
+.skills > .wide ul li {
+  width: fit-content !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  flex: 0 0 auto !important;
+  border-radius: 999px !important;
+}
