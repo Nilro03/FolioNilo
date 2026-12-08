@@ -259,6 +259,35 @@ function setupReveal() {
 
 $("year").textContent = new Date().getFullYear();
 
+/* ---------- loadJson ---------- */
+async function loadJSON(url) {
+  const res = await fetch(url);
+
+  if (!res.ok) {
+    throw new Error(`Failed to load ${url}: HTTP ${res.status}`);
+  }
+
+  const text = await res.text();
+
+  try {
+    return JSON.parse(text);
+  } catch (err) {
+    const match = err.message.match(/position (\d+)/);
+    const position = match ? Number(match[1]) : -1;
+
+    const before = position >= 0 ? text.slice(0, position) : "";
+    const line = before.split("\n").length;
+    const column = position >= 0
+      ? position - before.lastIndexOf("\n")
+      : "?";
+
+    throw new Error(
+      `Invalid JSON in ${url} at line ${line}, column ${column}: ${err.message}`
+    );
+  }
+}
+
+
 /* ---------- Load data, then build the page ---------- */
 
 async function loadJSON(url) {
