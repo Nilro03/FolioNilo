@@ -350,18 +350,6 @@
   min-width: 0;
 }
 
-.skills > .wide {
-  width: 100%;
-  box-sizing: border-box;
-  align-self: start;
-}
-
-@media (min-width: 1001px) {
-  .skills > .wide {
-    max-width: 100%;
-  }
-}
-
 @media (max-width: 1000px) {
   .skills {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -607,4 +595,21 @@
 .skills > .wide h3 {
   flex: 0 0 auto;
   min-width: 0;
+}
+
+/* Keep Strengths card compact on larger screens */
+@media (min-width: 561px) {
+  .skills > .wide {
+    height: auto;
+    min-height: 0;
+    align-content: start;
+    padding-bottom: 20px;
+  }
+
+  .skills > .wide ul {
+    flex: 0 1 auto;
+    align-content: flex-start;
+    height: auto;
+    min-height: 0;
+  }
 }
