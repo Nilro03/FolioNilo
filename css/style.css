@@ -321,7 +321,7 @@
 
   /* ============ EXPERTISE ============ */
   /* Four tool cards in a row; "wide" groups (Strengths) span the full width underneath */
-  .skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .skills { display: flex; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
   .skills > .wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 18px 40px; flex-wrap: wrap; }
   .skills > .wide h3 { flex: 0 0 auto; min-width: 200px; }
   .skills > .wide ul { flex: 1 1 400px; }
