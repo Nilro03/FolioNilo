@@ -325,57 +325,30 @@
 /* Four tool cards in a row; "wide" groups (Strengths) span the full width underneath */
 
 /* Strengths card */
-.skills > .wide {
-  grid-column: 1 / -1;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 18px 40px;
-  height: auto;
-  min-height: 0;
+
+/* ============ EXPERTISE ============ */
+/* Four tool cards in a row; "wide" groups (Strengths) span the full width underneath */
+.skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; align-items: start; align-content: start; }
+.skills > .wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 18px 40px; flex-wrap: wrap; height: auto; min-height: 0; align-self: start; }
+.skills > .wide h3 { flex: 0 0 auto; min-width: 200px; }
+.skills > .wide ul { flex: 1 1 400px; align-items: flex-start; align-content: flex-start; height: auto; min-height: 0; }
+.skills > .wide li { flex: 0 0 auto; align-self: flex-start; width: fit-content; height: auto; min-height: 0; }
+@media (max-width: 1000px) { .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .skills { grid-template-columns: 1fr; } .skills > .wide { flex-direction: column; align-items: stretch; } .skills > .wide ul { flex: 0 0 auto; width: 100%; } }
+.skills > div {
+  padding: 26px 26px 28px; border-radius: var(--r-md);
+  background: var(--surface); border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 18px;
+  height: auto; min-height: 0;
+}
+.skills h3 { display: flex; align-items: center; gap: 14px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; font-weight: 500; color: var(--ink); }
+.skills .ic { width: 38px; height: 38px; border-radius: 12px; font-size: 15px; }
+.skills ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.skills li {
+  font-size: 14.5px; line-height: 1.4; padding: 7px 14px; border-radius: 999px;
+  background: var(--bg); color: var(--ink-2); border: 1px solid var(--line);
 }
 
-.skills > .wide h3 {
-  flex: 0 0 auto;
-  min-width: 200px;
-}
-
-.skills > .wide ul {
-  display: flex;
-  flex: 1 1 400px;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  align-content: flex-start;
-  justify-content: flex-start;
-  gap: 8px;
-  height: auto;
-  min-height: 0;
-  margin: 0;
-}
-
-.skills > .wide ul li {
-  display: inline-flex;
-  flex: 0 0 auto;
-  align-self: flex-start;
-  width: fit-content;
-  height: auto;
-  min-height: 0;
-  padding: 7px 14px;
-  border-radius: 999px;
-}
-
-@media (max-width: 560px) {
-  .skills {
-    grid-template-columns: 1fr;
-  }
-
-  .skills > .wide {
-    flex-direction: column;
-    align-items: stretch;
-  }
-}
 
   /* ============ EXPERIENCE (dark panel) ============ */
   .panel-wrap { padding: 12px clamp(8px, 1.4vw, 20px); }
