@@ -347,6 +347,19 @@
 
 .skills > .wide ul {
   flex: 1 1 400px;
+  min-width: 0;
+}
+
+.skills > .wide {
+  width: 100%;
+  box-sizing: border-box;
+  align-self: start;
+}
+
+@media (min-width: 1001px) {
+  .skills > .wide {
+    max-width: 100%;
+  }
 }
 
 @media (max-width: 1000px) {
