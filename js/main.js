@@ -302,7 +302,6 @@ async function loadJSON(url) {
       [DATA.profile, DATA.projects, DATA.events, DATA.certificates].map(loadJSON)
     );
     renderStats(profile.stats, projects);
-    renderPillars(profile.pillars);
     renderProjects(projects);
     renderSkills(profile.skills);
     renderRoles(profile.roles);
