@@ -250,6 +250,10 @@
   .about-body p + p { color: var(--muted); }
   .about-hi { font-weight: 600; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -.03em; }
   .about-hi em { color: var(--accent); font-size: 1.08em; }
+  .about-head { display: flex; flex-direction: column; gap: 18px; max-width: 760px; margin-bottom: clamp(32px, 4vw, 56px); }
+  .about-split { align-items: start; }
+  .about-split .about-body { padding-top: 0; }
+  #about .photo { margin-top: 0; }
   .edu-list { list-style: disc; padding-left: 20px; margin: 12px 0 0; display: grid; gap: 14px; }
   .edu-list li::marker { color: var(--accent); }
   .edu-meta { display: block; color: var(--muted); font-size: 15px; }
