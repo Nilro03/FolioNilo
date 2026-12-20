@@ -32,7 +32,7 @@
     "tech": ["Laravel", "JavaScript", "MySQL", "Laragon"],
     "links": [],
     "cover": "e2e-cover.jpg",
-    "images": ["e2e-1.jpg", "e2e-2.jpg", "e2e-3.jpg"]
+    "images": ["e2e-1.jpg", "e2e-2.jpg", "e2e-3.png"]
   },
   {
     "title": "FloraSense",
