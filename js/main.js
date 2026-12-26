@@ -290,12 +290,6 @@ async function loadJSON(url) {
 
 /* ---------- Load data, then build the page ---------- */
 
-async function loadJSON(url) {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(url + " → " + res.status);
-  return res.json();
-}
-
 (async function init() {
   try {
     const [profile, projects, events, certificates] = await Promise.all(
